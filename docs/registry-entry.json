@@ -1,0 +1,21 @@
+{
+  "id": "93",
+  "slug": "unsent",
+  "name": "Unsent Letters & Release Pad",
+  "tagline": "A serene, 100% offline space to write unsent letters, seal them in an encrypted local vault, or burn them away.",
+  "category": "lifestyle",
+  "status": "incubating",
+  "hosting": "github-pages",
+  "primaryUrl": "https://unsent.004044.xyz",
+  "secondaryUrl": "https://unsent.004044.xyz",
+  "related": [
+    "90",
+    "96",
+    "97"
+  ],
+  "tags": [
+    "web",
+    "pwa",
+    "android"
+  ]
+}
